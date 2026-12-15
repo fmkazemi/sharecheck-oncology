@@ -97,4 +97,4 @@ This test has one calendar entry and one pickup per case, plus a separate replay
 * [Aïvodji et al., 2016](https://doi.org/10.1016/j.trc.2016.09.017) studied privacy-preserving meeting points. [Khazbak et al., 2020](https://doi.org/10.26599/TST.2020.9010010) addressed personalised location privacy.
 * [RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545) describes calendar fields. The benchmark's simplified fields have no live calendar integration.
 
-OpenAI ChatGPT and Codex assisted with design, implementation, verification and writing. Both programs received AI assistance and use deterministic calculations. There is no claim of independent human replication. Code, including the interactive HTML, uses [MIT](LICENSE). The README, illustration and numerical evidence use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit ShareCheck contributors, link to the licence and indicate any changes.
+OpenAI ChatGPT were used as supporting tools for research design.

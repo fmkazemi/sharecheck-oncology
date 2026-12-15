@@ -1,0 +1,1957 @@
+{
+  "SPDX-License-Identifier": "CC-BY-4.0",
+  "worlds": [
+    "F1",
+    "F2",
+    "F3",
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "sites": [
+    "Main hall",
+    "Garden",
+    "Atrium"
+  ],
+  "extra_steps": [
+    [
+      100,
+      400,
+      300
+    ],
+    [
+      150,
+      200,
+      400
+    ],
+    [
+      350,
+      350,
+      200
+    ],
+    [
+      300,
+      150,
+      350
+    ],
+    [
+      150,
+      400,
+      400
+    ],
+    [
+      400,
+      350,
+      250
+    ]
+  ],
+  "fictional_watch_increments": [
+    820,
+    480,
+    1100,
+    900,
+    450
+  ],
+  "personal_allowance": 4000,
+  "remaining": 250,
+  "replays": [
+    {
+      "day": "Tuesday",
+      "cap": 250,
+      "original": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "planned": [
+        "West door",
+        "Main hall",
+        "Atrium",
+        "East door",
+        "Main hall",
+        "Atrium"
+      ],
+      "before_code": 3,
+      "late_code": 5,
+      "anticipated_code": 4,
+      "before_opposite_cases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "late_opposite_cases": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "planned_opposite_cases": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "code_alone": 3
+    },
+    {
+      "day": "Thursday",
+      "cap": 250,
+      "original": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "planned": [
+        "East door",
+        "Main hall",
+        "Atrium",
+        "West door",
+        "Main hall",
+        "Atrium"
+      ],
+      "before_code": 3,
+      "late_code": 5,
+      "anticipated_code": 4,
+      "before_opposite_cases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "late_opposite_cases": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "planned_opposite_cases": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "code_alone": 3
+    }
+  ],
+  "audits": [
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 0,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 50,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 100,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 150,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ]
+      ],
+      "cover": [
+        "N2"
+      ],
+      "messages": [
+        "Main hall",
+        "West door",
+        "West door",
+        "East door",
+        "Main hall",
+        "East door"
+      ],
+      "correct_of_six": 5,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 250
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 200,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "West door",
+        "Garden",
+        "Main hall",
+        "East door"
+      ],
+      "correct_of_six": 4,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 600
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 250,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 1050
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 300,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F1",
+          "N3"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1050
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 350,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F1",
+          "N3"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F2",
+          "N3"
+        ],
+        [
+          "F3",
+          "N1"
+        ],
+        [
+          "F3",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1050
+    },
+    {
+      "day": "Tuesday",
+      "mode": "date",
+      "cap": 400,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F1",
+          "N3"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F2",
+          "N3"
+        ],
+        [
+          "F3",
+          "N1"
+        ],
+        [
+          "F3",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 3,
+      "cost": 1050
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 0,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 50,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 100,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 150,
+      "feasible_pairs": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "cover": [
+        "F2"
+      ],
+      "messages": [
+        "West door",
+        "Main hall",
+        "West door",
+        "East door",
+        "Main hall",
+        "East door"
+      ],
+      "correct_of_six": 5,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 300
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 200,
+      "feasible_pairs": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "cover": [
+        "F2"
+      ],
+      "messages": [
+        "West door",
+        "Main hall",
+        "West door",
+        "East door",
+        "Main hall",
+        "East door"
+      ],
+      "correct_of_six": 5,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 300
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 250,
+      "feasible_pairs": [
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "West door",
+        "Main hall",
+        "Atrium",
+        "East door",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 4,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 750
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 300,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Main hall",
+        "Atrium",
+        "Main hall",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1150
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 350,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Main hall",
+        "Atrium",
+        "Main hall",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1150
+    },
+    {
+      "day": "Tuesday",
+      "mode": "route",
+      "cap": 400,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Main hall",
+        "Atrium",
+        "Main hall",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 3,
+      "cost": 1150
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 0,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 50,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 100,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 150,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 200,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 250,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 300,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 350,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Tuesday",
+      "mode": "sent",
+      "cap": 400,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "West door",
+        "West door",
+        "West door",
+        "East door",
+        "East door",
+        "East door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 0,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 50,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 100,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 150,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ]
+      ],
+      "cover": [
+        "N2"
+      ],
+      "messages": [
+        "Main hall",
+        "East door",
+        "East door",
+        "West door",
+        "Main hall",
+        "West door"
+      ],
+      "correct_of_six": 5,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 250
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 200,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "East door",
+        "Garden",
+        "Main hall",
+        "West door"
+      ],
+      "correct_of_six": 4,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 600
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 250,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 1050
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 300,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F1",
+          "N3"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1050
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 350,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F1",
+          "N3"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F2",
+          "N3"
+        ],
+        [
+          "F3",
+          "N1"
+        ],
+        [
+          "F3",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1050
+    },
+    {
+      "day": "Thursday",
+      "mode": "date",
+      "cap": 400,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F1",
+          "N3"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F2",
+          "N3"
+        ],
+        [
+          "F3",
+          "N1"
+        ],
+        [
+          "F3",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N2"
+        ],
+        [
+          "F2",
+          "N1"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Garden",
+        "Atrium",
+        "Garden",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 3,
+      "cost": 1050
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 0,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 50,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 100,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 150,
+      "feasible_pairs": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "cover": [
+        "F2"
+      ],
+      "messages": [
+        "East door",
+        "Main hall",
+        "East door",
+        "West door",
+        "Main hall",
+        "West door"
+      ],
+      "correct_of_six": 5,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 300
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 200,
+      "feasible_pairs": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "matching": [
+        [
+          "F2",
+          "N2"
+        ]
+      ],
+      "cover": [
+        "F2"
+      ],
+      "messages": [
+        "East door",
+        "Main hall",
+        "East door",
+        "West door",
+        "Main hall",
+        "West door"
+      ],
+      "correct_of_six": 5,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 300
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 250,
+      "feasible_pairs": [
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "East door",
+        "Main hall",
+        "Atrium",
+        "West door",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 4,
+      "direct": 6,
+      "best_fixed": 5,
+      "cost": 750
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 300,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Main hall",
+        "Atrium",
+        "Main hall",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1150
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 350,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Main hall",
+        "Atrium",
+        "Main hall",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 4,
+      "cost": 1150
+    },
+    {
+      "day": "Thursday",
+      "mode": "route",
+      "cap": 400,
+      "feasible_pairs": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "matching": [
+        [
+          "F1",
+          "N1"
+        ],
+        [
+          "F2",
+          "N2"
+        ],
+        [
+          "F3",
+          "N3"
+        ]
+      ],
+      "cover": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "messages": [
+        "Main hall",
+        "Main hall",
+        "Atrium",
+        "Main hall",
+        "Main hall",
+        "Atrium"
+      ],
+      "correct_of_six": 3,
+      "direct": 6,
+      "best_fixed": 3,
+      "cost": 1150
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 0,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 50,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 100,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 150,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 200,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 250,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 300,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 350,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    },
+    {
+      "day": "Thursday",
+      "mode": "sent",
+      "cap": 400,
+      "feasible_pairs": [],
+      "matching": [],
+      "cover": [],
+      "messages": [
+        "East door",
+        "East door",
+        "East door",
+        "West door",
+        "West door",
+        "West door"
+      ],
+      "correct_of_six": 6,
+      "direct": 6,
+      "best_fixed": 6,
+      "cost": 0
+    }
+  ]
+}
